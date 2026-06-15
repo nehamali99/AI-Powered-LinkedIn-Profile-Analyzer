@@ -16,7 +16,7 @@ from reportlab.lib.styles import getSampleStyleSheet
 from google.colab import files
 
 # Gemini API Key
-API_KEY = "AQ.Ab8RN6JGG9vbU2pz4zw2rO9FSMKuH_yoEjrCIslDyYKYWOxDQQ"
+API_KEY = "your key"
 
 genai.configure(api_key=API_KEY)
 model = genai.GenerativeModel("gemini-2.5-flash")
